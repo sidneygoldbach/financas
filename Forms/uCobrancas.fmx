@@ -1,0 +1,582 @@
+object frmCobrancas: TfrmCobrancas
+  Left = 0
+  Top = 0
+  Caption = 'Cobran'#231'as'
+  ClientHeight = 800
+  ClientWidth = 1200
+  Position = ScreenCenter
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Orientations = [Portrait, Landscape]
+  DesignerMasterStyle = 0
+  object LayoutPrincipal: TLayout
+    Align = Client
+    Size.Width = 1200.000000000000000000
+    Size.Height = 800.000000000000000000
+    TabOrder = 0
+    object LayoutHeader: TLayout
+      Align = Top
+      Size.Width = 1200.000000000000000000
+      Size.Height = 100.000000000000000000
+      TabOrder = 0
+      object RectHeader: TRectangle
+        Align = Client
+        Fill.Color = xFF4A90E2
+        Fill.Kind = Gradient
+        Fill.Gradient.Points = <
+          item
+            Color = xFF4A90E2
+            Offset = 0.000000000000000000
+          end
+          item
+            Color = xFF357ABD
+            Offset = 1.000000000000000000
+          end>
+        Fill.Gradient.Style = Linear
+        Size.Width = 1200.000000000000000000
+        Size.Height = 100.000000000000000000
+        Stroke.Kind = None
+        XRadius = 8.000000000000000000
+        YRadius = 8.000000000000000000
+        object lblTitulo: TLabel
+          Align = Left
+          Margins.Left = 20.000000000000000000
+          Margins.Top = 15.000000000000000000
+          Position.X = 20.000000000000000000
+          Position.Y = 15.000000000000000000
+          Size.Width = 300.000000000000000000
+          Size.Height = 35.000000000000000000
+          Text = #128179' Cobran'#231'as'
+          TextSettings.Font.Size = 24.000000000000000000
+          TextSettings.Font.Style = [fsBold]
+          TextSettings.FontColor = claWhite
+          TabOrder = 0
+        end
+        object lblSubtitulo: TLabel
+          Align = Left
+          Margins.Left = 20.000000000000000000
+          Margins.Top = 50.000000000000000000
+          Position.X = 20.000000000000000000
+          Position.Y = 50.000000000000000000
+          Size.Width = 400.000000000000000000
+          Size.Height = 20.000000000000000000
+          Text = 'Gerencie as cobran'#231'as de aluguel e gere boletos'
+          TextSettings.Font.Size = 14.000000000000000000
+          TextSettings.FontColor = claWhite
+          TabOrder = 1
+        end
+        object lblSaldoAtual: TLabel
+          Align = Right
+          Margins.Right = 20.000000000000000000
+          Margins.Top = 25.000000000000000000
+          Position.X = 980.000000000000000000
+          Position.Y = 25.000000000000000000
+          Size.Width = 200.000000000000000000
+          Size.Height = 50.000000000000000000
+          Text = 'R$ 0,00'
+          TextSettings.Font.Size = 28.000000000000000000
+          TextSettings.Font.Style = [fsBold]
+          TextSettings.FontColor = claWhite
+          TextSettings.HorzAlign = Trailing
+          TabOrder = 2
+        end
+      end
+    end
+    object LayoutBotoes: TLayout
+      Align = Top
+      Margins.Left = 20.000000000000000000
+      Margins.Top = 10.000000000000000000
+      Margins.Right = 20.000000000000000000
+      Position.X = 20.000000000000000000
+      Position.Y = 110.000000000000000000
+      Size.Width = 1160.000000000000000000
+      Size.Height = 50.000000000000000000
+      TabOrder = 1
+      object btnNovaCobranca: TButton
+        Align = Right
+        Margins.Right = 10.000000000000000000
+        Position.X = 850.000000000000000000
+        Size.Width = 150.000000000000000000
+        Size.Height = 50.000000000000000000
+        StyleLookup = 'buttonstyle'
+        TabOrder = 0
+        Text = #10133' Nova Cobran'#231'a'
+        TextSettings.Font.Style = [fsBold]
+        OnClick = btnNovaCobrancaClick
+      end
+      object btnCobrancaRecorrente: TButton
+        Align = Right
+        Margins.Right = 10.000000000000000000
+        Position.X = 690.000000000000000000
+        Size.Width = 150.000000000000000000
+        Size.Height = 50.000000000000000000
+        StyleLookup = 'buttonstyle'
+        TabOrder = 1
+        Text = #128257' Recorrente'
+        TextSettings.Font.Style = [fsBold]
+        OnClick = btnCobrancaRecorrenteClick
+      end
+      object btnRelatorios: TButton
+        Align = Right
+        Position.X = 540.000000000000000000
+        Size.Width = 150.000000000000000000
+        Size.Height = 50.000000000000000000
+        StyleLookup = 'buttonstyle'
+        TabOrder = 2
+        Text = #128202' Relat'#243'rios'
+        TextSettings.Font.Style = [fsBold]
+        OnClick = btnRelatoriosClick
+      end
+    end
+    object LayoutCards: TLayout
+      Align = Top
+      Margins.Left = 20.000000000000000000
+      Margins.Top = 10.000000000000000000
+      Margins.Right = 20.000000000000000000
+      Position.X = 20.000000000000000000
+      Position.Y = 170.000000000000000000
+      Size.Width = 1160.000000000000000000
+      Size.Height = 120.000000000000000000
+      TabOrder = 2
+      object RectCardTotal: TRectangle
+        Align = Left
+        Margins.Right = 10.000000000000000000
+        Size.Width = 226.000000000000000000
+        Size.Height = 120.000000000000000000
+        Fill.Color = claWhite
+        Stroke.Color = claGray
+        XRadius = 8.000000000000000000
+        YRadius = 8.000000000000000000
+        object lblTotalCobrancas: TLabel
+          Align = Top
+          Margins.Left = 15.000000000000000000
+          Margins.Top = 15.000000000000000000
+          Position.X = 15.000000000000000000
+          Position.Y = 15.000000000000000000
+          Size.Width = 211.000000000000000000
+          Size.Height = 20.000000000000000000
+          Text = 'Total de Cobran'#231'as'
+          TextSettings.Font.Size = 12.000000000000000000
+          TextSettings.FontColor = claGray
+          TabOrder = 0
+        end
+        object lblTotalCobrancasValor: TLabel
+          Align = Client
+          Margins.Left = 15.000000000000000000
+          Margins.Top = 35.000000000000000000
+          Margins.Right = 15.000000000000000000
+          Margins.Bottom = 15.000000000000000000
+          Position.X = 15.000000000000000000
+          Position.Y = 35.000000000000000000
+          Size.Width = 196.000000000000000000
+          Size.Height = 70.000000000000000000
+          Text = '0'
+          TextSettings.Font.Size = 32.000000000000000000
+          TextSettings.Font.Style = [fsBold]
+          TextSettings.FontColor = xFF333333
+          TextSettings.VertAlign = Center
+          TabOrder = 1
+        end
+      end
+      object RectCardPagas: TRectangle
+        Align = Left
+        Margins.Right = 10.000000000000000000
+        Position.X = 236.000000000000000000
+        Size.Width = 226.000000000000000000
+        Size.Height = 120.000000000000000000
+        Fill.Color = claWhite
+        Stroke.Color = claGray
+        XRadius = 8.000000000000000000
+        YRadius = 8.000000000000000000
+        object lblCobrancasPagas: TLabel
+          Align = Top
+          Margins.Left = 15.000000000000000000
+          Margins.Top = 15.000000000000000000
+          Position.X = 15.000000000000000000
+          Position.Y = 15.000000000000000000
+          Size.Width = 211.000000000000000000
+          Size.Height = 20.000000000000000000
+          Text = 'Pagas'
+          TextSettings.Font.Size = 12.000000000000000000
+          TextSettings.FontColor = claGray
+          TabOrder = 0
+        end
+        object lblCobrancasPagasValor: TLabel
+          Align = Client
+          Margins.Left = 15.000000000000000000
+          Margins.Top = 35.000000000000000000
+          Margins.Right = 15.000000000000000000
+          Margins.Bottom = 15.000000000000000000
+          Position.X = 15.000000000000000000
+          Position.Y = 35.000000000000000000
+          Size.Width = 196.000000000000000000
+          Size.Height = 70.000000000000000000
+          Text = '0'
+          TextSettings.Font.Size = 32.000000000000000000
+          TextSettings.Font.Style = [fsBold]
+          TextSettings.FontColor = xFF22C55E
+          TextSettings.VertAlign = Center
+          TabOrder = 1
+        end
+      end
+      object RectCardPendentes: TRectangle
+        Align = Left
+        Margins.Right = 10.000000000000000000
+        Position.X = 472.000000000000000000
+        Size.Width = 226.000000000000000000
+        Size.Height = 120.000000000000000000
+        Fill.Color = claWhite
+        Stroke.Color = claGray
+        XRadius = 8.000000000000000000
+        YRadius = 8.000000000000000000
+        object lblCobrancasPendentes: TLabel
+          Align = Top
+          Margins.Left = 15.000000000000000000
+          Margins.Top = 15.000000000000000000
+          Position.X = 15.000000000000000000
+          Position.Y = 15.000000000000000000
+          Size.Width = 211.000000000000000000
+          Size.Height = 20.000000000000000000
+          Text = 'Pendentes'
+          TextSettings.Font.Size = 12.000000000000000000
+          TextSettings.FontColor = claGray
+          TabOrder = 0
+        end
+        object lblCobrancasPendentesValor: TLabel
+          Align = Client
+          Margins.Left = 15.000000000000000000
+          Margins.Top = 35.000000000000000000
+          Margins.Right = 15.000000000000000000
+          Margins.Bottom = 15.000000000000000000
+          Position.X = 15.000000000000000000
+          Position.Y = 35.000000000000000000
+          Size.Width = 196.000000000000000000
+          Size.Height = 70.000000000000000000
+          Text = '0'
+          TextSettings.Font.Size = 32.000000000000000000
+          TextSettings.Font.Style = [fsBold]
+          TextSettings.FontColor = xFF3B82F6
+          TextSettings.VertAlign = Center
+          TabOrder = 1
+        end
+      end
+      object RectCardVencidas: TRectangle
+        Align = Left
+        Margins.Right = 10.000000000000000000
+        Position.X = 708.000000000000000000
+        Size.Width = 226.000000000000000000
+        Size.Height = 120.000000000000000000
+        Fill.Color = claWhite
+        Stroke.Color = claGray
+        XRadius = 8.000000000000000000
+        YRadius = 8.000000000000000000
+        object lblCobrancasVencidas: TLabel
+          Align = Top
+          Margins.Left = 15.000000000000000000
+          Margins.Top = 15.000000000000000000
+          Position.X = 15.000000000000000000
+          Position.Y = 15.000000000000000000
+          Size.Width = 211.000000000000000000
+          Size.Height = 20.000000000000000000
+          Text = 'Vencidas'
+          TextSettings.Font.Size = 12.000000000000000000
+          TextSettings.FontColor = claGray
+          TabOrder = 0
+        end
+        object lblCobrancasVencidasValor: TLabel
+          Align = Client
+          Margins.Left = 15.000000000000000000
+          Margins.Top = 35.000000000000000000
+          Margins.Right = 15.000000000000000000
+          Margins.Bottom = 15.000000000000000000
+          Position.X = 15.000000000000000000
+          Position.Y = 35.000000000000000000
+          Size.Width = 196.000000000000000000
+          Size.Height = 70.000000000000000000
+          Text = '0'
+          TextSettings.Font.Size = 32.000000000000000000
+          TextSettings.Font.Style = [fsBold]
+          TextSettings.FontColor = xFFEF4444
+          TextSettings.VertAlign = Center
+          TabOrder = 1
+        end
+      end
+      object RectCardValorTotal: TRectangle
+        Align = Client
+        Position.X = 944.000000000000000000
+        Size.Width = 216.000000000000000000
+        Size.Height = 120.000000000000000000
+        Fill.Color = claWhite
+        Stroke.Color = claGray
+        XRadius = 8.000000000000000000
+        YRadius = 8.000000000000000000
+        object lblValorTotal: TLabel
+          Align = Top
+          Margins.Left = 15.000000000000000000
+          Margins.Top = 15.000000000000000000
+          Position.X = 15.000000000000000000
+          Position.Y = 15.000000000000000000
+          Size.Width = 201.000000000000000000
+          Size.Height = 20.000000000000000000
+          Text = 'Valor Total'
+          TextSettings.Font.Size = 12.000000000000000000
+          TextSettings.FontColor = claGray
+          TabOrder = 0
+        end
+        object lblValorTotalValor: TLabel
+          Align = Client
+          Margins.Left = 15.000000000000000000
+          Margins.Top = 35.000000000000000000
+          Margins.Right = 15.000000000000000000
+          Margins.Bottom = 15.000000000000000000
+          Position.X = 15.000000000000000000
+          Position.Y = 35.000000000000000000
+          Size.Width = 186.000000000000000000
+          Size.Height = 70.000000000000000000
+          Text = 'R$ 0,00'
+          TextSettings.Font.Size = 24.000000000000000000
+          TextSettings.Font.Style = [fsBold]
+          TextSettings.FontColor = xFF8B5CF6
+          TextSettings.VertAlign = Center
+          TabOrder = 1
+        end
+      end
+    end
+    object LayoutFiltros: TLayout
+      Align = Top
+      Margins.Left = 20.000000000000000000
+      Margins.Top = 10.000000000000000000
+      Margins.Right = 20.000000000000000000
+      Position.X = 20.000000000000000000
+      Position.Y = 300.000000000000000000
+      Size.Width = 1160.000000000000000000
+      Size.Height = 80.000000000000000000
+      TabOrder = 3
+      object RectFiltros: TRectangle
+        Align = Client
+        Fill.Color = claWhite
+        Size.Width = 1160.000000000000000000
+        Size.Height = 80.000000000000000000
+        Stroke.Color = claGray
+        XRadius = 8.000000000000000000
+        YRadius = 8.000000000000000000
+        object edtBuscar: TEdit
+          Align = Left
+          Margins.Left = 15.000000000000000000
+          Margins.Top = 15.000000000000000000
+          Margins.Right = 10.000000000000000000
+          Margins.Bottom = 15.000000000000000000
+          Position.X = 15.000000000000000000
+          Position.Y = 15.000000000000000000
+          Size.Width = 200.000000000000000000
+          Size.Height = 50.000000000000000000
+          TabOrder = 0
+          TextPrompt = 'Buscar cliente, im'#243'vel...'
+        end
+        object cmbStatus: TComboBox
+          Align = Left
+          Margins.Top = 15.000000000000000000
+          Margins.Right = 10.000000000000000000
+          Margins.Bottom = 15.000000000000000000
+          Position.X = 225.000000000000000000
+          Position.Y = 15.000000000000000000
+          Size.Width = 120.000000000000000000
+          Size.Height = 50.000000000000000000
+          TabOrder = 1
+        end
+        object cmbPeriodo: TComboBox
+          Align = Left
+          Margins.Top = 15.000000000000000000
+          Margins.Right = 10.000000000000000000
+          Margins.Bottom = 15.000000000000000000
+          Position.X = 355.000000000000000000
+          Position.Y = 15.000000000000000000
+          Size.Width = 120.000000000000000000
+          Size.Height = 50.000000000000000000
+          TabOrder = 2
+        end
+        object dtDataInicial: TDateEdit
+          Align = Left
+          Margins.Top = 15.000000000000000000
+          Margins.Right = 10.000000000000000000
+          Margins.Bottom = 15.000000000000000000
+          Position.X = 485.000000000000000000
+          Position.Y = 15.000000000000000000
+          Size.Width = 120.000000000000000000
+          Size.Height = 50.000000000000000000
+          TabOrder = 3
+        end
+        object dtDataFinal: TDateEdit
+          Align = Left
+          Margins.Top = 15.000000000000000000
+          Margins.Right = 10.000000000000000000
+          Margins.Bottom = 15.000000000000000000
+          Position.X = 615.000000000000000000
+          Position.Y = 15.000000000000000000
+          Size.Width = 120.000000000000000000
+          Size.Height = 50.000000000000000000
+          TabOrder = 4
+        end
+        object btnFiltrar: TButton
+          Align = Left
+          Margins.Top = 15.000000000000000000
+          Margins.Right = 10.000000000000000000
+          Margins.Bottom = 15.000000000000000000
+          Position.X = 745.000000000000000000
+          Position.Y = 15.000000000000000000
+          Size.Width = 80.000000000000000000
+          Size.Height = 50.000000000000000000
+          StyleLookup = 'buttonstyle'
+          TabOrder = 5
+          Text = 'Filtrar'
+          OnClick = btnFiltrarClick
+        end
+        object btnLimparFiltros: TButton
+          Align = Left
+          Margins.Top = 15.000000000000000000
+          Margins.Right = 15.000000000000000000
+          Margins.Bottom = 15.000000000000000000
+          Position.X = 835.000000000000000000
+          Position.Y = 15.000000000000000000
+          Size.Width = 80.000000000000000000
+          Size.Height = 50.000000000000000000
+          StyleLookup = 'buttonstyle'
+          TabOrder = 6
+          Text = 'Limpar'
+          OnClick = btnLimparFiltrosClick
+        end
+      end
+    end
+    object TabControl: TTabControl
+      Align = Client
+      Margins.Left = 20.000000000000000000
+      Margins.Top = 10.000000000000000000
+      Margins.Right = 20.000000000000000000
+      Margins.Bottom = 20.000000000000000000
+      Position.X = 20.000000000000000000
+      Position.Y = 390.000000000000000000
+      Size.Width = 1160.000000000000000000
+      Size.Height = 390.000000000000000000
+      TabOrder = 4
+      TabIndex = 0
+      TabPosition = Top
+      OnChange = TabControlChange
+      object TabCobrancas: TTabItem
+        CustomIcon = <
+          item
+          end>
+        IsSelected = True
+        Size.Width = 120.000000000000000000
+        Size.Height = 26.000000000000000000
+        StyleLookup = ''
+        TabOrder = 0
+        Text = 'Cobran'#231'as'
+        ExplicitSize.cx = 50.000000000000000000
+        ExplicitSize.cy = 50.000000000000000000
+        object lvCobrancas: TListView
+          Align = Client
+          Size.Width = 1160.000000000000000000
+          Size.Height = 314.000000000000000000
+          TabOrder = 0
+          OnItemClick = lvCobrancasItemClick
+        end
+        object btnCarregarMais: TButton
+          Align = Bottom
+          Margins.Left = 20.000000000000000000
+          Margins.Top = 10.000000000000000000
+          Margins.Right = 20.000000000000000000
+          Margins.Bottom = 20.000000000000000000
+          Position.X = 20.000000000000000000
+          Position.Y = 334.000000000000000000
+          Size.Width = 1120.000000000000000000
+          Size.Height = 40.000000000000000000
+          StyleLookup = 'buttonstyle'
+          TabOrder = 1
+          Text = 'Carregar Mais'
+          Visible = False
+          OnClick = btnCarregarMaisClick
+        end
+      end
+      object TabAssinaturas: TTabItem
+        CustomIcon = <
+          item
+          end>
+        IsSelected = False
+        Size.Width = 120.000000000000000000
+        Size.Height = 26.000000000000000000
+        StyleLookup = ''
+        TabOrder = 0
+        Text = 'Assinaturas'
+        ExplicitSize.cx = 50.000000000000000000
+        ExplicitSize.cy = 50.000000000000000000
+        object lvAssinaturas: TListView
+          Align = Client
+          Size.Width = 1160.000000000000000000
+          Size.Height = 314.000000000000000000
+          TabOrder = 0
+        end
+        object btnCarregarMaisAssinaturas: TButton
+          Align = Bottom
+          Margins.Left = 20.000000000000000000
+          Margins.Top = 10.000000000000000000
+          Margins.Right = 20.000000000000000000
+          Margins.Bottom = 20.000000000000000000
+          Position.X = 20.000000000000000000
+          Position.Y = 334.000000000000000000
+          Size.Width = 1120.000000000000000000
+          Size.Height = 40.000000000000000000
+          StyleLookup = 'buttonstyle'
+          TabOrder = 1
+          Text = 'Carregar Mais'
+          Visible = False
+          OnClick = btnCarregarMaisAssinaturasClick
+        end
+      end
+      object TabRelatorios: TTabItem
+        CustomIcon = <
+          item
+          end>
+        IsSelected = False
+        Size.Width = 120.000000000000000000
+        Size.Height = 26.000000000000000000
+        StyleLookup = ''
+        TabOrder = 0
+        Text = 'Relat'#243'rios'
+        ExplicitSize.cx = 50.000000000000000000
+        ExplicitSize.cy = 50.000000000000000000
+        object LayoutRelatorios: TLayout
+          Align = Client
+          Size.Width = 1160.000000000000000000
+          Size.Height = 364.000000000000000000
+          TabOrder = 0
+          object btnGerarRelatorio: TButton
+            Align = Top
+            Margins.Left = 20.000000000000000000
+            Margins.Top = 10.000000000000000000
+            Margins.Right = 20.000000000000000000
+            Margins.Bottom = 10.000000000000000000
+            Position.X = 20.000000000000000000
+            Position.Y = 10.000000000000000000
+            Size.Width = 1120.000000000000000000
+            Size.Height = 40.000000000000000000
+            StyleLookup = 'buttonstyle'
+            TabOrder = 0
+            Text = 'Gerar Relat'#243'rio de Inadimpl'#234'ncia'
+            OnClick = btnGerarRelatorioClick
+          end
+          object lvInadimplencia: TListView
+            Align = Client
+            Margins.Left = 20.000000000000000000
+            Margins.Right = 20.000000000000000000
+            Margins.Bottom = 20.000000000000000000
+            Position.X = 20.000000000000000000
+            Position.Y = 60.000000000000000000
+            Size.Width = 1120.000000000000000000
+            Size.Height = 284.000000000000000000
+            TabOrder = 1
+          end
+        end
+      end
+    end
+  end
+end

@@ -1,0 +1,467 @@
+object frmDashboard: TfrmDashboard
+  Left = 0
+  Top = 0
+  Caption = 'Dashboard'
+  ClientHeight = 600
+  ClientWidth = 800
+  FormFactor.Width = 320
+  FormFactor.Height = 568
+  FormFactor.Devices = [Desktop, iPhone, iPad]
+  OnCreate = FormCreate
+  OnShow = FormShow
+  DesignerMasterStyle = 0
+  object LayoutMain: TLayout
+    Align = Client
+    Size.Width = 800.000000000000000000
+    Size.Height = 600.000000000000000000
+    TabOrder = 0
+    object ScrollBox: TScrollBox
+      Align = Client
+      Size.Width = 800.000000000000000000
+      Size.Height = 600.000000000000000000
+      TabOrder = 0
+      Viewport.Width = 800.000000000000000000
+      Viewport.Height = 1200.000000000000000000
+      object LayoutCards: TLayout
+        Align = Top
+        Margins.Left = 20.000000000000000000
+        Margins.Top = 20.000000000000000000
+        Margins.Right = 20.000000000000000000
+        Margins.Bottom = 10.000000000000000000
+        Position.X = 20.000000000000000000
+        Position.Y = 20.000000000000000000
+        Size.Width = 760.000000000000000000
+        Size.Height = 200.000000000000000000
+        TabOrder = 0
+        object CardReceitaTotal: TRectangle
+          Align = Left
+          Fill.Color = claWhite
+          Margins.Right = 10.000000000000000000
+          Position.X = 0.000000000000000000
+          Position.Y = 0.000000000000000000
+          Size.Width = 180.000000000000000000
+          Size.Height = 200.000000000000000000
+          Stroke.Color = claLightgray
+          XRadius = 8.000000000000000000
+          YRadius = 8.000000000000000000
+          object lblReceitaTotal: TLabel
+            Align = Top
+            Margins.Left = 15.000000000000000000
+            Margins.Top = 15.000000000000000000
+            Margins.Right = 15.000000000000000000
+            Position.X = 15.000000000000000000
+            Position.Y = 15.000000000000000000
+            Size.Width = 150.000000000000000000
+            Size.Height = 20.000000000000000000
+            Size.PlatformDefault = False
+            Text = 'Receita Total'
+            TextSettings.Font.Size = 14.000000000000000000
+            TextSettings.FontColor = claGray
+            TabOrder = 0
+          end
+          object lblReceitaTotalValor: TLabel
+            Align = Top
+            Margins.Left = 15.000000000000000000
+            Margins.Top = 5.000000000000000000
+            Margins.Right = 15.000000000000000000
+            Position.X = 15.000000000000000000
+            Position.Y = 40.000000000000000000
+            Size.Width = 150.000000000000000000
+            Size.Height = 30.000000000000000000
+            Size.PlatformDefault = False
+            Text = 'R$ 0,00'
+            TextSettings.Font.Size = 20.000000000000000000
+            TextSettings.Font.StyleExt = {00070000000000000004000000}
+            TextSettings.FontColor = claBlack
+            TabOrder = 1
+          end
+          object lblReceitaTotalVariacao: TLabel
+            Align = Bottom
+            Margins.Left = 15.000000000000000000
+            Margins.Right = 15.000000000000000000
+            Margins.Bottom = 15.000000000000000000
+            Position.X = 15.000000000000000000
+            Position.Y = 165.000000000000000000
+            Size.Width = 150.000000000000000000
+            Size.Height = 20.000000000000000000
+            Size.PlatformDefault = False
+            Text = '+0% vs m'#234's anterior'
+            TextSettings.Font.Size = 12.000000000000000000
+            TextSettings.FontColor = claGreen
+            TabOrder = 2
+          end
+        end
+        object CardReceitaRecebida: TRectangle
+          Align = Left
+          Fill.Color = claWhite
+          Margins.Right = 10.000000000000000000
+          Position.X = 190.000000000000000000
+          Position.Y = 0.000000000000000000
+          Size.Width = 180.000000000000000000
+          Size.Height = 200.000000000000000000
+          Stroke.Color = claLightgray
+          XRadius = 8.000000000000000000
+          YRadius = 8.000000000000000000
+          object lblReceitaRecebida: TLabel
+            Align = Top
+            Margins.Left = 15.000000000000000000
+            Margins.Top = 15.000000000000000000
+            Margins.Right = 15.000000000000000000
+            Position.X = 15.000000000000000000
+            Position.Y = 15.000000000000000000
+            Size.Width = 150.000000000000000000
+            Size.Height = 20.000000000000000000
+            Size.PlatformDefault = False
+            Text = 'Receita Recebida'
+            TextSettings.Font.Size = 14.000000000000000000
+            TextSettings.FontColor = claGray
+            TabOrder = 0
+          end
+          object lblReceitaRecebidaValor: TLabel
+            Align = Top
+            Margins.Left = 15.000000000000000000
+            Margins.Top = 5.000000000000000000
+            Margins.Right = 15.000000000000000000
+            Position.X = 15.000000000000000000
+            Position.Y = 40.000000000000000000
+            Size.Width = 150.000000000000000000
+            Size.Height = 30.000000000000000000
+            Size.PlatformDefault = False
+            Text = 'R$ 0,00'
+            TextSettings.Font.Size = 20.000000000000000000
+            TextSettings.Font.StyleExt = {00070000000000000004000000}
+            TextSettings.FontColor = claBlack
+            TabOrder = 1
+          end
+          object lblTaxaRecebimento: TLabel
+            Align = Bottom
+            Margins.Left = 15.000000000000000000
+            Margins.Right = 15.000000000000000000
+            Margins.Bottom = 15.000000000000000000
+            Position.X = 15.000000000000000000
+            Position.Y = 165.000000000000000000
+            Size.Width = 150.000000000000000000
+            Size.Height = 20.000000000000000000
+            Size.PlatformDefault = False
+            Text = '0% da receita total'
+            TextSettings.Font.Size = 12.000000000000000000
+            TextSettings.FontColor = claBlue
+            TabOrder = 2
+          end
+        end
+        object CardReceitaPendente: TRectangle
+          Align = Left
+          Fill.Color = claWhite
+          Margins.Right = 10.000000000000000000
+          Position.X = 380.000000000000000000
+          Position.Y = 0.000000000000000000
+          Size.Width = 180.000000000000000000
+          Size.Height = 200.000000000000000000
+          Stroke.Color = claLightgray
+          XRadius = 8.000000000000000000
+          YRadius = 8.000000000000000000
+          object lblReceitaPendente: TLabel
+            Align = Top
+            Margins.Left = 15.000000000000000000
+            Margins.Top = 15.000000000000000000
+            Margins.Right = 15.000000000000000000
+            Position.X = 15.000000000000000000
+            Position.Y = 15.000000000000000000
+            Size.Width = 150.000000000000000000
+            Size.Height = 20.000000000000000000
+            Size.PlatformDefault = False
+            Text = 'Receita Pendente'
+            TextSettings.Font.Size = 14.000000000000000000
+            TextSettings.FontColor = claGray
+            TabOrder = 0
+          end
+          object lblReceitaPendenteValor: TLabel
+            Align = Top
+            Margins.Left = 15.000000000000000000
+            Margins.Top = 5.000000000000000000
+            Margins.Right = 15.000000000000000000
+            Position.X = 15.000000000000000000
+            Position.Y = 40.000000000000000000
+            Size.Width = 150.000000000000000000
+            Size.Height = 30.000000000000000000
+            Size.PlatformDefault = False
+            Text = 'R$ 0,00'
+            TextSettings.Font.Size = 20.000000000000000000
+            TextSettings.Font.StyleExt = {00070000000000000004000000}
+            TextSettings.FontColor = claBlack
+            TabOrder = 1
+          end
+          object lblCobrancasPendentes: TLabel
+            Align = Bottom
+            Margins.Left = 15.000000000000000000
+            Margins.Right = 15.000000000000000000
+            Margins.Bottom = 15.000000000000000000
+            Position.X = 15.000000000000000000
+            Position.Y = 165.000000000000000000
+            Size.Width = 150.000000000000000000
+            Size.Height = 20.000000000000000000
+            Size.PlatformDefault = False
+            Text = '0 cobran'#231'as pendentes'
+            TextSettings.Font.Size = 12.000000000000000000
+            TextSettings.FontColor = claOrange
+            TabOrder = 2
+          end
+        end
+        object CardInadimplencia: TRectangle
+          Align = Left
+          Fill.Color = claWhite
+          Position.X = 570.000000000000000000
+          Position.Y = 0.000000000000000000
+          Size.Width = 180.000000000000000000
+          Size.Height = 200.000000000000000000
+          Stroke.Color = claLightgray
+          XRadius = 8.000000000000000000
+          YRadius = 8.000000000000000000
+          object lblInadimplencia: TLabel
+            Align = Top
+            Margins.Left = 15.000000000000000000
+            Margins.Top = 15.000000000000000000
+            Margins.Right = 15.000000000000000000
+            Position.X = 15.000000000000000000
+            Position.Y = 15.000000000000000000
+            Size.Width = 150.000000000000000000
+            Size.Height = 20.000000000000000000
+            Size.PlatformDefault = False
+            Text = 'Taxa de Inadimpl'#234'ncia'
+            TextSettings.Font.Size = 14.000000000000000000
+            TextSettings.FontColor = claGray
+            TabOrder = 0
+          end
+          object lblInadimplenciaValor: TLabel
+            Align = Top
+            Margins.Left = 15.000000000000000000
+            Margins.Top = 5.000000000000000000
+            Margins.Right = 15.000000000000000000
+            Position.X = 15.000000000000000000
+            Position.Y = 40.000000000000000000
+            Size.Width = 150.000000000000000000
+            Size.Height = 30.000000000000000000
+            Size.PlatformDefault = False
+            Text = '0%'
+            TextSettings.Font.Size = 20.000000000000000000
+            TextSettings.Font.StyleExt = {00070000000000000004000000}
+            TextSettings.FontColor = claBlack
+            TabOrder = 1
+          end
+          object lblValorVencido: TLabel
+            Align = Bottom
+            Margins.Left = 15.000000000000000000
+            Margins.Right = 15.000000000000000000
+            Margins.Bottom = 15.000000000000000000
+            Position.X = 15.000000000000000000
+            Position.Y = 165.000000000000000000
+            Size.Width = 150.000000000000000000
+            Size.Height = 20.000000000000000000
+            Size.PlatformDefault = False
+            Text = 'R$ 0,00 em atraso'
+            TextSettings.Font.Size = 12.000000000000000000
+            TextSettings.FontColor = claRed
+            TabOrder = 2
+          end
+        end
+      end
+      object LayoutCharts: TLayout
+        Align = Top
+        Margins.Left = 20.000000000000000000
+        Margins.Top = 10.000000000000000000
+        Margins.Right = 20.000000000000000000
+        Margins.Bottom = 10.000000000000000000
+        Position.X = 20.000000000000000000
+        Position.Y = 240.000000000000000000
+        Size.Width = 760.000000000000000000
+        Size.Height = 300.000000000000000000
+        TabOrder = 1
+        object LayoutGraficos: TLayout
+          Align = Client
+          Size.Width = 760.000000000000000000
+          Size.Height = 300.000000000000000000
+          TabOrder = 0
+          object RectGraficoReceita: TRectangle
+            Align = Left
+            Fill.Color = claWhite
+            Margins.Right = 10.000000000000000000
+            Position.X = 0.000000000000000000
+            Position.Y = 0.000000000000000000
+            Size.Width = 375.000000000000000000
+            Size.Height = 300.000000000000000000
+            Stroke.Color = claLightgray
+            XRadius = 8.000000000000000000
+            YRadius = 8.000000000000000000
+            object lblTituloGraficoReceita: TLabel
+              Align = Top
+              Margins.Left = 15.000000000000000000
+              Margins.Top = 15.000000000000000000
+              Margins.Right = 15.000000000000000000
+              Position.X = 15.000000000000000000
+              Position.Y = 15.000000000000000000
+              Size.Width = 345.000000000000000000
+              Size.Height = 25.000000000000000000
+              Size.PlatformDefault = False
+              Text = 'Receita dos '#218'ltimos 6 Meses'
+              TextSettings.Font.Size = 16.000000000000000000
+              TextSettings.Font.StyleExt = {00070000000000000004000000}
+              TextSettings.FontColor = claBlack
+              TabOrder = 0
+            end
+          end
+          object RectGraficoStatus: TRectangle
+            Align = Client
+            Fill.Color = claWhite
+            Size.Width = 375.000000000000000000
+            Size.Height = 300.000000000000000000
+            Stroke.Color = claLightgray
+            XRadius = 8.000000000000000000
+            YRadius = 8.000000000000000000
+            object lblTituloGraficoStatus: TLabel
+              Align = Top
+              Margins.Left = 15.000000000000000000
+              Margins.Top = 15.000000000000000000
+              Margins.Right = 15.000000000000000000
+              Position.X = 15.000000000000000000
+              Position.Y = 15.000000000000000000
+              Size.Width = 345.000000000000000000
+              Size.Height = 25.000000000000000000
+              Size.PlatformDefault = False
+              Text = 'Status das Cobran'#231'as'
+              TextSettings.Font.Size = 16.000000000000000000
+              TextSettings.Font.StyleExt = {00070000000000000004000000}
+              TextSettings.FontColor = claBlack
+              TabOrder = 0
+            end
+          end
+        end
+      end
+      object LayoutTables: TLayout
+        Align = Top
+        Margins.Left = 20.000000000000000000
+        Margins.Top = 10.000000000000000000
+        Margins.Right = 20.000000000000000000
+        Margins.Bottom = 20.000000000000000000
+        Position.X = 20.000000000000000000
+        Position.Y = 560.000000000000000000
+        Size.Width = 760.000000000000000000
+        Size.Height = 300.000000000000000000
+        TabOrder = 2
+        object LayoutProximosVencimentos: TLayout
+          Align = Left
+          Margins.Right = 10.000000000000000000
+          Position.X = 0.000000000000000000
+          Position.Y = 0.000000000000000000
+          Size.Width = 375.000000000000000000
+          Size.Height = 300.000000000000000000
+          TabOrder = 0
+          object RectProximosVencimentos: TRectangle
+            Align = Client
+            Fill.Color = claWhite
+            Size.Width = 375.000000000000000000
+            Size.Height = 300.000000000000000000
+            Stroke.Color = claLightgray
+            XRadius = 8.000000000000000000
+            YRadius = 8.000000000000000000
+            object lblTituloVencimentos: TLabel
+              Align = Top
+              Margins.Left = 15.000000000000000000
+              Margins.Top = 15.000000000000000000
+              Margins.Right = 15.000000000000000000
+              Position.X = 15.000000000000000000
+              Position.Y = 15.000000000000000000
+              Size.Width = 345.000000000000000000
+              Size.Height = 25.000000000000000000
+              Size.PlatformDefault = False
+              Text = 'Pr'#243'ximos Vencimentos (7 dias)'
+              TextSettings.Font.Size = 16.000000000000000000
+              TextSettings.Font.StyleExt = {00070000000000000004000000}
+              TextSettings.FontColor = claBlack
+              TabOrder = 0
+            end
+            object ListViewVencimentos: TListView
+              ItemAppearanceClassName = 'TImageListItemBottomDetailAppearance'
+              ItemEditAppearanceClassName = 'TImageListItemBottomDetailShowCheckAppearance'
+              HeaderAppearanceClassName = 'TListHeaderObjects'
+              FooterAppearanceClassName = 'TListHeaderObjects'
+              Align = Client
+              Margins.Left = 15.000000000000000000
+              Margins.Top = 5.000000000000000000
+              Margins.Right = 15.000000000000000000
+              Margins.Bottom = 15.000000000000000000
+              Position.X = 15.000000000000000000
+              Position.Y = 45.000000000000000000
+              Size.Width = 345.000000000000000000
+              Size.Height = 240.000000000000000000
+              Size.PlatformDefault = False
+              TabOrder = 1
+            end
+          end
+        end
+        object LayoutInadimplentes: TLayout
+          Align = Client
+          Size.Width = 375.000000000000000000
+          Size.Height = 300.000000000000000000
+          TabOrder = 1
+          object RectInadimplentes: TRectangle
+            Align = Client
+            Fill.Color = claWhite
+            Size.Width = 375.000000000000000000
+            Size.Height = 300.000000000000000000
+            Stroke.Color = claLightgray
+            XRadius = 8.000000000000000000
+            YRadius = 8.000000000000000000
+            object lblTituloInadimplentes: TLabel
+              Align = Top
+              Margins.Left = 15.000000000000000000
+              Margins.Top = 15.000000000000000000
+              Margins.Right = 15.000000000000000000
+              Position.X = 15.000000000000000000
+              Position.Y = 15.000000000000000000
+              Size.Width = 345.000000000000000000
+              Size.Height = 25.000000000000000000
+              Size.PlatformDefault = False
+              Text = 'Maiores Inadimplentes'
+              TextSettings.Font.Size = 16.000000000000000000
+              TextSettings.Font.StyleExt = {00070000000000000004000000}
+              TextSettings.FontColor = claBlack
+              TabOrder = 0
+            end
+            object ListViewInadimplentes: TListView
+              ItemAppearanceClassName = 'TImageListItemBottomDetailAppearance'
+              ItemEditAppearanceClassName = 'TImageListItemBottomDetailShowCheckAppearance'
+              HeaderAppearanceClassName = 'TListHeaderObjects'
+              FooterAppearanceClassName = 'TListHeaderObjects'
+              Align = Client
+              Margins.Left = 15.000000000000000000
+              Margins.Top = 5.000000000000000000
+              Margins.Right = 15.000000000000000000
+              Margins.Bottom = 15.000000000000000000
+              Position.X = 15.000000000000000000
+              Position.Y = 45.000000000000000000
+              Size.Width = 345.000000000000000000
+              Size.Height = 240.000000000000000000
+              Size.PlatformDefault = False
+              TabOrder = 1
+            end
+          end
+        end
+      end
+      object btnAtualizar: TButton
+        Align = Top
+        Margins.Left = 20.000000000000000000
+        Margins.Top = 10.000000000000000000
+        Margins.Right = 20.000000000000000000
+        Margins.Bottom = 10.000000000000000000
+        Position.X = 20.000000000000000000
+        Position.Y = 880.000000000000000000
+        Size.Width = 760.000000000000000000
+        Size.Height = 40.000000000000000000
+        Size.PlatformDefault = False
+        TabOrder = 3
+        Text = 'Atualizar Dados'
+        OnClick = btnAtualizarClick
+      end
+    end
+  end
+end

@@ -1,0 +1,689 @@
+object frmFinanceiro: TfrmFinanceiro
+  Left = 0
+  Top = 0
+  Caption = 'Meu Dinheiro'
+  ClientHeight = 600
+  ClientWidth = 800
+  FormFactor.Width = 320
+  FormFactor.Height = 568
+  FormFactor.Devices = [Desktop, iPhone, iPad]
+  OnCreate = FormCreate
+  OnShow = FormShow
+  DesignerMasterStyle = 0
+  object LayoutMain: TLayout
+    Align = Client
+    Size.Width = 800.000000000000000000
+    Size.Height = 600.000000000000000000
+    TabOrder = 0
+    object TabControlFinanceiro: TTabControl
+      Align = Client
+      Size.Width = 800.000000000000000000
+      Size.Height = 600.000000000000000000
+      TabOrder = 0
+      TabPosition = Top
+      OnChange = TabControlFinanceiroChange
+      Sizes = (
+        800s
+        570s
+        800s
+        570s
+        800s
+        570s
+        800s
+        570s)
+      object TabResumo: TTabItem
+        CustomIcon = <
+          item
+          end>
+        IsSelected = True
+        Size.Width = 200.000000000000000000
+        Size.Height = 30.000000000000000000
+        StyleLookup = ''
+        TabOrder = 0
+        Text = 'Resumo'
+        ExplicitSize.cx = 50.000000000000000000
+        ExplicitSize.cy = 50.000000000000000000
+        object LayoutResumo: TLayout
+          Align = Client
+          Size.Width = 800.000000000000000000
+          Size.Height = 570.000000000000000000
+          TabOrder = 0
+          object ScrollBoxResumo: TScrollBox
+            Align = Client
+            Size.Width = 800.000000000000000000
+            Size.Height = 570.000000000000000000
+            TabOrder = 0
+            Viewport.Width = 800.000000000000000000
+            Viewport.Height = 570.000000000000000000
+            object LayoutCardsResumo: TLayout
+              Align = Top
+              Margins.Left = 20.000000000000000000
+              Margins.Top = 20.000000000000000000
+              Margins.Right = 20.000000000000000000
+              Margins.Bottom = 20.000000000000000000
+              Position.X = 20.000000000000000000
+              Position.Y = 20.000000000000000000
+              Size.Width = 760.000000000000000000
+              Size.Height = 200.000000000000000000
+              TabOrder = 0
+              object CardSaldo: TRectangle
+                Align = Left
+                Fill.Color = claWhite
+                Margins.Right = 10.000000000000000000
+                Position.X = 0.000000000000000000
+                Position.Y = 0.000000000000000000
+                Size.Width = 180.000000000000000000
+                Size.Height = 200.000000000000000000
+                Stroke.Color = claLightgray
+                XRadius = 8.000000000000000000
+                YRadius = 8.000000000000000000
+                object lblSaldoTitulo: TLabel
+                  Align = Top
+                  Margins.Left = 15.000000000000000000
+                  Margins.Top = 15.000000000000000000
+                  Margins.Right = 15.000000000000000000
+                  Position.X = 15.000000000000000000
+                  Position.Y = 15.000000000000000000
+                  Size.Width = 150.000000000000000000
+                  Size.Height = 20.000000000000000000
+                  Size.PlatformDefault = False
+                  Text = 'Saldo Dispon'#237'vel'
+                  TextSettings.Font.Size = 14.000000000000000000
+                  TextSettings.FontColor = claGray
+                  TabOrder = 0
+                end
+                object lblSaldoValor: TLabel
+                  Align = Top
+                  Margins.Left = 15.000000000000000000
+                  Margins.Top = 5.000000000000000000
+                  Margins.Right = 15.000000000000000000
+                  Position.X = 15.000000000000000000
+                  Position.Y = 40.000000000000000000
+                  Size.Width = 150.000000000000000000
+                  Size.Height = 30.000000000000000000
+                  Size.PlatformDefault = False
+                  Text = 'R$ 0,00'
+                  TextSettings.Font.Size = 20.000000000000000000
+                  TextSettings.Font.StyleExt = {00070000000000000004000000}
+                  TextSettings.FontColor = claGreen
+                  TabOrder = 1
+                end
+              end
+              object CardReceitas: TRectangle
+                Align = Left
+                Fill.Color = claWhite
+                Margins.Right = 10.000000000000000000
+                Position.X = 190.000000000000000000
+                Position.Y = 0.000000000000000000
+                Size.Width = 180.000000000000000000
+                Size.Height = 200.000000000000000000
+                Stroke.Color = claLightgray
+                XRadius = 8.000000000000000000
+                YRadius = 8.000000000000000000
+                object lblReceitasTitulo: TLabel
+                  Align = Top
+                  Margins.Left = 15.000000000000000000
+                  Margins.Top = 15.000000000000000000
+                  Margins.Right = 15.000000000000000000
+                  Position.X = 15.000000000000000000
+                  Position.Y = 15.000000000000000000
+                  Size.Width = 150.000000000000000000
+                  Size.Height = 20.000000000000000000
+                  Size.PlatformDefault = False
+                  Text = 'Receitas do M'#234's'
+                  TextSettings.Font.Size = 14.000000000000000000
+                  TextSettings.FontColor = claGray
+                  TabOrder = 0
+                end
+                object lblReceitasValor: TLabel
+                  Align = Top
+                  Margins.Left = 15.000000000000000000
+                  Margins.Top = 5.000000000000000000
+                  Margins.Right = 15.000000000000000000
+                  Position.X = 15.000000000000000000
+                  Position.Y = 40.000000000000000000
+                  Size.Width = 150.000000000000000000
+                  Size.Height = 30.000000000000000000
+                  Size.PlatformDefault = False
+                  Text = 'R$ 0,00'
+                  TextSettings.Font.Size = 20.000000000000000000
+                  TextSettings.Font.StyleExt = {00070000000000000004000000}
+                  TextSettings.FontColor = claBlue
+                  TabOrder = 1
+                end
+              end
+              object CardDespesas: TRectangle
+                Align = Left
+                Fill.Color = claWhite
+                Margins.Right = 10.000000000000000000
+                Position.X = 380.000000000000000000
+                Position.Y = 0.000000000000000000
+                Size.Width = 180.000000000000000000
+                Size.Height = 200.000000000000000000
+                Stroke.Color = claLightgray
+                XRadius = 8.000000000000000000
+                YRadius = 8.000000000000000000
+                object lblDespesasTitulo: TLabel
+                  Align = Top
+                  Margins.Left = 15.000000000000000000
+                  Margins.Top = 15.000000000000000000
+                  Margins.Right = 15.000000000000000000
+                  Position.X = 15.000000000000000000
+                  Position.Y = 15.000000000000000000
+                  Size.Width = 150.000000000000000000
+                  Size.Height = 20.000000000000000000
+                  Size.PlatformDefault = False
+                  Text = 'Despesas do M'#234's'
+                  TextSettings.Font.Size = 14.000000000000000000
+                  TextSettings.FontColor = claGray
+                  TabOrder = 0
+                end
+                object lblDespesasValor: TLabel
+                  Align = Top
+                  Margins.Left = 15.000000000000000000
+                  Margins.Top = 5.000000000000000000
+                  Margins.Right = 15.000000000000000000
+                  Position.X = 15.000000000000000000
+                  Position.Y = 40.000000000000000000
+                  Size.Width = 150.000000000000000000
+                  Size.Height = 30.000000000000000000
+                  Size.PlatformDefault = False
+                  Text = 'R$ 0,00'
+                  TextSettings.Font.Size = 20.000000000000000000
+                  TextSettings.Font.StyleExt = {00070000000000000004000000}
+                  TextSettings.FontColor = claRed
+                  TabOrder = 1
+                end
+              end
+              object CardResultado: TRectangle
+                Align = Left
+                Fill.Color = claWhite
+                Position.X = 570.000000000000000000
+                Position.Y = 0.000000000000000000
+                Size.Width = 180.000000000000000000
+                Size.Height = 200.000000000000000000
+                Stroke.Color = claLightgray
+                XRadius = 8.000000000000000000
+                YRadius = 8.000000000000000000
+                object lblResultadoTitulo: TLabel
+                  Align = Top
+                  Margins.Left = 15.000000000000000000
+                  Margins.Top = 15.000000000000000000
+                  Margins.Right = 15.000000000000000000
+                  Position.X = 15.000000000000000000
+                  Position.Y = 15.000000000000000000
+                  Size.Width = 150.000000000000000000
+                  Size.Height = 20.000000000000000000
+                  Size.PlatformDefault = False
+                  Text = 'Resultado do M'#234's'
+                  TextSettings.Font.Size = 14.000000000000000000
+                  TextSettings.FontColor = claGray
+                  TabOrder = 0
+                end
+                object lblResultadoValor: TLabel
+                  Align = Top
+                  Margins.Left = 15.000000000000000000
+                  Margins.Top = 5.000000000000000000
+                  Margins.Right = 15.000000000000000000
+                  Position.X = 15.000000000000000000
+                  Position.Y = 40.000000000000000000
+                  Size.Width = 150.000000000000000000
+                  Size.Height = 30.000000000000000000
+                  Size.PlatformDefault = False
+                  Text = 'R$ 0,00'
+                  TextSettings.Font.Size = 20.000000000000000000
+                  TextSettings.Font.StyleExt = {00070000000000000004000000}
+                  TextSettings.FontColor = claPurple
+                  TabOrder = 1
+                end
+              end
+            end
+          end
+        end
+      end
+      object TabExtrato: TTabItem
+        CustomIcon = <
+          item
+          end>
+        IsSelected = False
+        Size.Width = 200.000000000000000000
+        Size.Height = 30.000000000000000000
+        StyleLookup = ''
+        TabOrder = 0
+        Text = 'Extrato'
+        ExplicitSize.cx = 50.000000000000000000
+        ExplicitSize.cy = 50.000000000000000000
+        object LayoutExtrato: TLayout
+          Align = Client
+          Size.Width = 800.000000000000000000
+          Size.Height = 570.000000000000000000
+          TabOrder = 0
+          object LayoutFiltrosExtrato: TLayout
+            Align = Top
+            Margins.Left = 20.000000000000000000
+            Margins.Top = 20.000000000000000000
+            Margins.Right = 20.000000000000000000
+            Margins.Bottom = 10.000000000000000000
+            Position.X = 20.000000000000000000
+            Position.Y = 20.000000000000000000
+            Size.Width = 760.000000000000000000
+            Size.Height = 80.000000000000000000
+            TabOrder = 0
+            object lblDataInicio: TLabel
+              Align = Left
+              Margins.Right = 10.000000000000000000
+              Position.X = 0.000000000000000000
+              Position.Y = 0.000000000000000000
+              Size.Width = 80.000000000000000000
+              Size.Height = 80.000000000000000000
+              Size.PlatformDefault = False
+              Text = 'Data In'#237'cio:'
+              TextSettings.VertAlign = Center
+              TabOrder = 0
+            end
+            object edtDataInicio: TDateEdit
+              Align = Left
+              Margins.Right = 20.000000000000000000
+              Position.X = 90.000000000000000000
+              Position.Y = 0.000000000000000000
+              Size.Width = 120.000000000000000000
+              Size.Height = 80.000000000000000000
+              Size.PlatformDefault = False
+              TabOrder = 1
+            end
+            object lblDataFim: TLabel
+              Align = Left
+              Margins.Right = 10.000000000000000000
+              Position.X = 230.000000000000000000
+              Position.Y = 0.000000000000000000
+              Size.Width = 60.000000000000000000
+              Size.Height = 80.000000000000000000
+              Size.PlatformDefault = False
+              Text = 'Data Fim:'
+              TextSettings.VertAlign = Center
+              TabOrder = 2
+            end
+            object edtDataFim: TDateEdit
+              Align = Left
+              Margins.Right = 20.000000000000000000
+              Position.X = 300.000000000000000000
+              Position.Y = 0.000000000000000000
+              Size.Width = 120.000000000000000000
+              Size.Height = 80.000000000000000000
+              Size.PlatformDefault = False
+              TabOrder = 3
+            end
+            object cmbTipoTransacao: TComboBox
+              Align = Left
+              Margins.Right = 20.000000000000000000
+              Position.X = 440.000000000000000000
+              Position.Y = 0.000000000000000000
+              Size.Width = 150.000000000000000000
+              Size.Height = 80.000000000000000000
+              Size.PlatformDefault = False
+              TabOrder = 4
+            end
+            object btnFiltrarExtrato: TButton
+              Align = Left
+              Position.X = 610.000000000000000000
+              Position.Y = 0.000000000000000000
+              Size.Width = 100.000000000000000000
+              Size.Height = 80.000000000000000000
+              Size.PlatformDefault = False
+              TabOrder = 5
+              Text = 'Filtrar'
+              OnClick = btnFiltrarExtratoClick
+            end
+          end
+          object ListViewExtrato: TListView
+            ItemAppearanceClassName = 'TImageListItemBottomDetailAppearance'
+            ItemEditAppearanceClassName = 'TImageListItemBottomDetailShowCheckAppearance'
+            HeaderAppearanceClassName = 'TListHeaderObjects'
+            FooterAppearanceClassName = 'TListHeaderObjects'
+            Align = Client
+            Margins.Left = 20.000000000000000000
+            Margins.Right = 20.000000000000000000
+            Margins.Bottom = 60.000000000000000000
+            Position.X = 20.000000000000000000
+            Position.Y = 110.000000000000000000
+            Size.Width = 760.000000000000000000
+            Size.Height = 400.000000000000000000
+            Size.PlatformDefault = False
+            TabOrder = 1
+          end
+          object btnCarregarMaisExtrato: TButton
+            Align = Bottom
+            Margins.Left = 20.000000000000000000
+            Margins.Right = 20.000000000000000000
+            Margins.Bottom = 20.000000000000000000
+            Position.X = 20.000000000000000000
+            Position.Y = 530.000000000000000000
+            Size.Width = 760.000000000000000000
+            Size.Height = 40.000000000000000000
+            Size.PlatformDefault = False
+            TabOrder = 2
+            Text = 'Carregar Mais'
+            OnClick = btnCarregarMaisExtratoClick
+          end
+        end
+      end
+      object TabTransferencias: TTabItem
+        CustomIcon = <
+          item
+          end>
+        IsSelected = False
+        Size.Width = 200.000000000000000000
+        Size.Height = 30.000000000000000000
+        StyleLookup = ''
+        TabOrder = 0
+        Text = 'Transfer'#234'ncias'
+        ExplicitSize.cx = 50.000000000000000000
+        ExplicitSize.cy = 50.000000000000000000
+        object LayoutTransferencias: TLayout
+          Align = Client
+          Size.Width = 800.000000000000000000
+          Size.Height = 570.000000000000000000
+          TabOrder = 0
+          object LayoutNovaTransferencia: TLayout
+            Align = Top
+            Margins.Left = 20.000000000000000000
+            Margins.Top = 20.000000000000000000
+            Margins.Right = 20.000000000000000000
+            Margins.Bottom = 10.000000000000000000
+            Position.X = 20.000000000000000000
+            Position.Y = 20.000000000000000000
+            Size.Width = 760.000000000000000000
+            Size.Height = 120.000000000000000000
+            TabOrder = 0
+            object lblTipoTransferencia: TLabel
+              Align = Top
+              Margins.Bottom = 5.000000000000000000
+              Position.X = 0.000000000000000000
+              Position.Y = 0.000000000000000000
+              Size.Width = 760.000000000000000000
+              Size.Height = 20.000000000000000000
+              Size.PlatformDefault = False
+              Text = 'Tipo de Transfer'#234'ncia:'
+              TabOrder = 0
+            end
+            object cmbTipoTransferencia: TComboBox
+              Align = Top
+              Margins.Bottom = 10.000000000000000000
+              Position.X = 0.000000000000000000
+              Position.Y = 25.000000000000000000
+              Size.Width = 760.000000000000000000
+              Size.Height = 30.000000000000000000
+              Size.PlatformDefault = False
+              TabOrder = 1
+              OnChange = cmbTipoTransferenciaChange
+            end
+            object lblValorTransferencia: TLabel
+              Align = Top
+              Margins.Bottom = 5.000000000000000000
+              Position.X = 0.000000000000000000
+              Position.Y = 65.000000000000000000
+              Size.Width = 760.000000000000000000
+              Size.Height = 20.000000000000000000
+              Size.PlatformDefault = False
+              Text = 'Valor:'
+              TabOrder = 2
+            end
+            object edtValorTransferencia: TNumberBox
+              Align = Top
+              Margins.Bottom = 10.000000000000000000
+              Position.X = 0.000000000000000000
+              Position.Y = 90.000000000000000000
+              Size.Width = 760.000000000000000000
+              Size.Height = 30.000000000000000000
+              Size.PlatformDefault = False
+              TabOrder = 3
+            end
+          end
+          object lblChavePix: TLabel
+            Align = Top
+            Margins.Left = 20.000000000000000000
+            Margins.Right = 20.000000000000000000
+            Margins.Bottom = 5.000000000000000000
+            Position.X = 20.000000000000000000
+            Position.Y = 150.000000000000000000
+            Size.Width = 760.000000000000000000
+            Size.Height = 20.000000000000000000
+            Size.PlatformDefault = False
+            Text = 'Chave PIX:'
+            TabOrder = 1
+          end
+          object edtChavePix: TEdit
+            Align = Top
+            Margins.Left = 20.000000000000000000
+            Margins.Right = 20.000000000000000000
+            Margins.Bottom = 10.000000000000000000
+            Position.X = 20.000000000000000000
+            Position.Y = 175.000000000000000000
+            Size.Width = 760.000000000000000000
+            Size.Height = 30.000000000000000000
+            Size.PlatformDefault = False
+            TabOrder = 2
+          end
+          object lblDescricaoTransferencia: TLabel
+            Align = Top
+            Margins.Left = 20.000000000000000000
+            Margins.Right = 20.000000000000000000
+            Margins.Bottom = 5.000000000000000000
+            Position.X = 20.000000000000000000
+            Position.Y = 215.000000000000000000
+            Size.Width = 760.000000000000000000
+            Size.Height = 20.000000000000000000
+            Size.PlatformDefault = False
+            Text = 'Descri'#231#227'o:'
+            TabOrder = 3
+          end
+          object edtDescricaoTransferencia: TEdit
+            Align = Top
+            Margins.Left = 20.000000000000000000
+            Margins.Right = 20.000000000000000000
+            Margins.Bottom = 10.000000000000000000
+            Position.X = 20.000000000000000000
+            Position.Y = 240.000000000000000000
+            Size.Width = 760.000000000000000000
+            Size.Height = 30.000000000000000000
+            Size.PlatformDefault = False
+            TabOrder = 4
+          end
+          object btnCriarTransferencia: TButton
+            Align = Top
+            Margins.Left = 20.000000000000000000
+            Margins.Right = 20.000000000000000000
+            Margins.Bottom = 20.000000000000000000
+            Position.X = 20.000000000000000000
+            Position.Y = 280.000000000000000000
+            Size.Width = 760.000000000000000000
+            Size.Height = 40.000000000000000000
+            Size.PlatformDefault = False
+            TabOrder = 5
+            Text = 'Criar Transfer'#234'ncia'
+            OnClick = btnCriarTransferenciaClick
+          end
+          object ListViewTransferencias: TListView
+            ItemAppearanceClassName = 'TImageListItemBottomDetailAppearance'
+            ItemEditAppearanceClassName = 'TImageListItemBottomDetailShowCheckAppearance'
+            HeaderAppearanceClassName = 'TListHeaderObjects'
+            FooterAppearanceClassName = 'TListHeaderObjects'
+            Align = Client
+            Margins.Left = 20.000000000000000000
+            Margins.Right = 20.000000000000000000
+            Margins.Bottom = 60.000000000000000000
+            Position.X = 20.000000000000000000
+            Position.Y = 340.000000000000000000
+            Size.Width = 760.000000000000000000
+            Size.Height = 170.000000000000000000
+            Size.PlatformDefault = False
+            TabOrder = 6
+          end
+          object btnCarregarMaisTransferencias: TButton
+            Align = Bottom
+            Margins.Left = 20.000000000000000000
+            Margins.Right = 20.000000000000000000
+            Margins.Bottom = 20.000000000000000000
+            Position.X = 20.000000000000000000
+            Position.Y = 530.000000000000000000
+            Size.Width = 760.000000000000000000
+            Size.Height = 40.000000000000000000
+            Size.PlatformDefault = False
+            TabOrder = 7
+            Text = 'Carregar Mais'
+            OnClick = btnCarregarMaisTransferenciasClick
+          end
+        end
+      end
+      object TabPagueContas: TTabItem
+        CustomIcon = <
+          item
+          end>
+        IsSelected = False
+        Size.Width = 200.000000000000000000
+        Size.Height = 30.000000000000000000
+        StyleLookup = ''
+        TabOrder = 0
+        Text = 'Pague Contas'
+        ExplicitSize.cx = 50.000000000000000000
+        ExplicitSize.cy = 50.000000000000000000
+        object LayoutPagueContas: TLayout
+          Align = Client
+          Size.Width = 800.000000000000000000
+          Size.Height = 570.000000000000000000
+          TabOrder = 0
+          object LayoutNovoPagamento: TLayout
+            Align = Top
+            Margins.Left = 20.000000000000000000
+            Margins.Top = 20.000000000000000000
+            Margins.Right = 20.000000000000000000
+            Margins.Bottom = 10.000000000000000000
+            Position.X = 20.000000000000000000
+            Position.Y = 20.000000000000000000
+            Size.Width = 760.000000000000000000
+            Size.Height = 200.000000000000000000
+            TabOrder = 0
+            object lblCodigoBarras: TLabel
+              Align = Top
+              Margins.Bottom = 5.000000000000000000
+              Position.X = 0.000000000000000000
+              Position.Y = 0.000000000000000000
+              Size.Width = 760.000000000000000000
+              Size.Height = 20.000000000000000000
+              Size.PlatformDefault = False
+              Text = 'C'#243'digo de Barras:'
+              TabOrder = 0
+            end
+            object edtCodigoBarras: TEdit
+              Align = Top
+              Margins.Bottom = 10.000000000000000000
+              Position.X = 0.000000000000000000
+              Position.Y = 25.000000000000000000
+              Size.Width = 760.000000000000000000
+              Size.Height = 30.000000000000000000
+              Size.PlatformDefault = False
+              TabOrder = 1
+            end
+            object btnConsultarConta: TButton
+              Align = Top
+              Margins.Bottom = 10.000000000000000000
+              Position.X = 0.000000000000000000
+              Position.Y = 65.000000000000000000
+              Size.Width = 760.000000000000000000
+              Size.Height = 30.000000000000000000
+              Size.PlatformDefault = False
+              TabOrder = 2
+              Text = 'Consultar Conta'
+              OnClick = btnConsultarContaClick
+            end
+            object lblValorConta: TLabel
+              Align = Top
+              Margins.Bottom = 5.000000000000000000
+              Position.X = 0.000000000000000000
+              Position.Y = 105.000000000000000000
+              Size.Width = 760.000000000000000000
+              Size.Height = 20.000000000000000000
+              Size.PlatformDefault = False
+              Text = 'Valor:'
+              TabOrder = 3
+            end
+            object edtValorConta: TNumberBox
+              Align = Top
+              Margins.Bottom = 10.000000000000000000
+              Position.X = 0.000000000000000000
+              Position.Y = 130.000000000000000000
+              Size.Width = 760.000000000000000000
+              Size.Height = 30.000000000000000000
+              Size.PlatformDefault = False
+              TabOrder = 4
+            end
+            object lblDescricaoConta: TLabel
+              Align = Top
+              Margins.Bottom = 5.000000000000000000
+              Position.X = 0.000000000000000000
+              Position.Y = 170.000000000000000000
+              Size.Width = 760.000000000000000000
+              Size.Height = 20.000000000000000000
+              Size.PlatformDefault = False
+              Text = 'Descri'#231#227'o:'
+              TabOrder = 5
+            end
+            object edtDescricaoConta: TEdit
+              Align = Top
+              Position.X = 0.000000000000000000
+              Position.Y = 195.000000000000000000
+              Size.Width = 760.000000000000000000
+              Size.Height = 30.000000000000000000
+              Size.PlatformDefault = False
+              TabOrder = 6
+            end
+          end
+          object btnPagarConta: TButton
+            Align = Top
+            Margins.Left = 20.000000000000000000
+            Margins.Right = 20.000000000000000000
+            Margins.Bottom = 20.000000000000000000
+            Position.X = 20.000000000000000000
+            Position.Y = 230.000000000000000000
+            Size.Width = 760.000000000000000000
+            Size.Height = 40.000000000000000000
+            Size.PlatformDefault = False
+            TabOrder = 1
+            Text = 'Pagar Conta'
+            OnClick = btnPagarContaClick
+          end
+          object ListViewContas: TListView
+            ItemAppearanceClassName = 'TImageListItemBottomDetailAppearance'
+            ItemEditAppearanceClassName = 'TImageListItemBottomDetailShowCheckAppearance'
+            HeaderAppearanceClassName = 'TListHeaderObjects'
+            FooterAppearanceClassName = 'TListHeaderObjects'
+            Align = Client
+            Margins.Left = 20.000000000000000000
+            Margins.Right = 20.000000000000000000
+            Margins.Bottom = 60.000000000000000000
+            Position.X = 20.000000000000000000
+            Position.Y = 290.000000000000000000
+            Size.Width = 760.000000000000000000
+            Size.Height = 220.000000000000000000
+            Size.PlatformDefault = False
+            TabOrder = 2
+          end
+          object btnCarregarMaisContas: TButton
+            Align = Bottom
+            Margins.Left = 20.000000000000000000
+            Margins.Right = 20.000000000000000000
+            Margins.Bottom = 20.000000000000000000
+            Position.X = 20.000000000000000000
+            Position.Y = 530.000000000000000000
+            Size.Width = 760.000000000000000000
+            Size.Height = 40.000000000000000000
+            Size.PlatformDefault = False
+            TabOrder = 3
+            Text = 'Carregar Mais'
+            OnClick = btnCarregarMaisContasClick
+          end
+        end
+      end
+    end
+  end
+end

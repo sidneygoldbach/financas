@@ -1,0 +1,236 @@
+object frmConfiguracao: TfrmConfiguracao
+  Left = 0
+  Top = 0
+  Caption = 'Configura'#231#245'es'
+  ClientHeight = 500
+  ClientWidth = 450
+  FormFactor.Width = 320
+  FormFactor.Height = 568
+  FormFactor.Devices = [Desktop, iPhone, iPad]
+  OnCreate = FormCreate
+  OnShow = FormShow
+  DesignerMasterStyle = 0
+  object LayoutMain: TLayout
+    Align = Client
+    Size.Width = 450.000000000000000000
+    Size.Height = 500.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 0
+    object LayoutHeader: TLayout
+      Align = Top
+      Size.Width = 450.000000000000000000
+      Size.Height = 60.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 0
+      object RectHeader: TRectangle
+        Align = Client
+        Fill.Color = xFF1976D2
+        Size.Width = 450.000000000000000000
+        Size.Height = 60.000000000000000000
+        Size.PlatformDefault = False
+        Stroke.Kind = None
+        object lblTitle: TLabel
+          Align = Center
+          StyledSettings = [Family]
+          Size.Width = 250.000000000000000000
+          Size.Height = 25.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 18.000000000000000000
+          TextSettings.Font.StyleExt = {00070000000000000004000000}
+          TextSettings.FontColor = claWhite
+          TextSettings.Trimming = None
+          Text = 'Configura'#231#245'es do Sistema'
+          TabOrder = 0
+        end
+      end
+    end
+    object LayoutContent: TLayout
+      Align = Client
+      Size.Width = 450.000000000000000000
+      Size.Height = 380.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 1
+      object RectForm: TRectangle
+        Align = Client
+        Fill.Color = claWhite
+        Margins.Left = 20.000000000000000000
+        Margins.Top = 20.000000000000000000
+        Margins.Right = 20.000000000000000000
+        Margins.Bottom = 20.000000000000000000
+        Size.Width = 410.000000000000000000
+        Size.Height = 340.000000000000000000
+        Size.PlatformDefault = False
+        Stroke.Color = claLightgray
+        object LayoutForm: TLayout
+          Align = Client
+          Margins.Left = 20.000000000000000000
+          Margins.Top = 20.000000000000000000
+          Margins.Right = 20.000000000000000000
+          Margins.Bottom = 20.000000000000000000
+          Size.Width = 370.000000000000000000
+          Size.Height = 300.000000000000000000
+          Size.PlatformDefault = False
+          TabOrder = 0
+          object lblApiKey: TLabel
+            Align = Top
+            Margins.Bottom = 5.000000000000000000
+            Size.Width = 370.000000000000000000
+            Size.Height = 20.000000000000000000
+            Size.PlatformDefault = False
+            TextSettings.Trimming = None
+            Text = 'Chave da API Asaas:'
+            TabOrder = 0
+          end
+          object edtApiKey: TEdit
+            Touch.InteractiveGestures = [LongTap, DoubleTap]
+            Align = Top
+            TabOrder = 1
+            Position.Y = 25.000000000000000000
+            Margins.Bottom = 10.000000000000000000
+            Size.Width = 370.000000000000000000
+            Size.Height = 32.000000000000000000
+            Size.PlatformDefault = False
+          end
+          object lblEnvironment: TLabel
+            Align = Top
+            Margins.Bottom = 5.000000000000000000
+            Position.Y = 67.000000000000000000
+            Size.Width = 370.000000000000000000
+            Size.Height = 20.000000000000000000
+            Size.PlatformDefault = False
+            TextSettings.Trimming = None
+            Text = 'Ambiente:'
+            TabOrder = 2
+          end
+          object cbEnvironment: TComboBox
+            Align = Top
+            Margins.Bottom = 10.000000000000000000
+            Position.Y = 92.000000000000000000
+            Size.Width = 370.000000000000000000
+            Size.Height = 32.000000000000000000
+            Size.PlatformDefault = False
+            TabOrder = 3
+          end
+          object lblCompanyName: TLabel
+            Align = Top
+            Margins.Bottom = 5.000000000000000000
+            Position.Y = 134.000000000000000000
+            Size.Width = 370.000000000000000000
+            Size.Height = 20.000000000000000000
+            Size.PlatformDefault = False
+            TextSettings.Trimming = None
+            Text = 'Nome da Empresa:'
+            TabOrder = 4
+          end
+          object edtCompanyName: TEdit
+            Touch.InteractiveGestures = [LongTap, DoubleTap]
+            Align = Top
+            TabOrder = 5
+            Position.Y = 159.000000000000000000
+            Margins.Bottom = 10.000000000000000000
+            Size.Width = 370.000000000000000000
+            Size.Height = 32.000000000000000000
+            Size.PlatformDefault = False
+          end
+          object lblCompanyEmail: TLabel
+            Align = Top
+            Margins.Bottom = 5.000000000000000000
+            Position.Y = 201.000000000000000000
+            Size.Width = 370.000000000000000000
+            Size.Height = 20.000000000000000000
+            Size.PlatformDefault = False
+            TextSettings.Trimming = None
+            Text = 'E-mail da Empresa:'
+            TabOrder = 6
+          end
+          object edtCompanyEmail: TEdit
+            Touch.InteractiveGestures = [LongTap, DoubleTap]
+            Align = Top
+            TabOrder = 7
+            Position.Y = 226.000000000000000000
+            Margins.Bottom = 10.000000000000000000
+            Size.Width = 370.000000000000000000
+            Size.Height = 32.000000000000000000
+            Size.PlatformDefault = False
+          end
+          object lblCompanyPhone: TLabel
+            Align = Top
+            Margins.Bottom = 5.000000000000000000
+            Position.Y = 268.000000000000000000
+            Size.Width = 370.000000000000000000
+            Size.Height = 20.000000000000000000
+            Size.PlatformDefault = False
+            TextSettings.Trimming = None
+            Text = 'Telefone da Empresa:'
+            TabOrder = 8
+          end
+          object edtCompanyPhone: TEdit
+            Touch.InteractiveGestures = [LongTap, DoubleTap]
+            Align = Top
+            TabOrder = 9
+            Position.Y = 293.000000000000000000
+            Size.Width = 370.000000000000000000
+            Size.Height = 32.000000000000000000
+            Size.PlatformDefault = False
+          end
+        end
+      end
+    end
+    object LayoutButtons: TLayout
+      Align = Bottom
+      Position.Y = 440.000000000000000000
+      Size.Width = 450.000000000000000000
+      Size.Height = 60.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 2
+      object btnTestar: TButton
+        Align = Left
+        Margins.Left = 20.000000000000000000
+        Margins.Top = 10.000000000000000000
+        Margins.Right = 10.000000000000000000
+        Margins.Bottom = 10.000000000000000000
+        Position.X = 20.000000000000000000
+        Position.Y = 10.000000000000000000
+        Size.Width = 120.000000000000000000
+        Size.Height = 40.000000000000000000
+        Size.PlatformDefault = False
+        TabOrder = 0
+        Text = 'Testar Conex'#227'o'
+        TextSettings.Trimming = None
+        OnClick = btnTestarClick
+      end
+      object btnCancelar: TButton
+        Align = Right
+        Margins.Left = 10.000000000000000000
+        Margins.Top = 10.000000000000000000
+        Margins.Right = 20.000000000000000000
+        Margins.Bottom = 10.000000000000000000
+        Position.X = 320.000000000000000000
+        Position.Y = 10.000000000000000000
+        Size.Width = 110.000000000000000000
+        Size.Height = 40.000000000000000000
+        Size.PlatformDefault = False
+        TabOrder = 1
+        Text = 'Cancelar'
+        TextSettings.Trimming = None
+        OnClick = btnCancelarClick
+      end
+      object btnSalvar: TButton
+        Align = Right
+        Margins.Left = 10.000000000000000000
+        Margins.Top = 10.000000000000000000
+        Margins.Right = 10.000000000000000000
+        Margins.Bottom = 10.000000000000000000
+        Position.X = 190.000000000000000000
+        Position.Y = 10.000000000000000000
+        Size.Width = 110.000000000000000000
+        Size.Height = 40.000000000000000000
+        Size.PlatformDefault = False
+        TabOrder = 2
+        Text = 'Salvar'
+        TextSettings.Trimming = None
+        OnClick = btnSalvarClick
+      end
+    end
+  end
+end
